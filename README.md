@@ -1,6 +1,6 @@
 # Agent YOLO Dead Loop Handler
 
-[![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Contributors](https://img.shields.io/badge/contributors-welcome-green.svg)](CONTRIBUTING.md)
 [![Release](https://img.shields.io/badge/release-v1.0.0-brightgreen.svg)](https://github.com/NeoMei/AgentYoloDeadLoopHandler/releases/tag/v1.0.0)
 
@@ -441,7 +441,7 @@ git pull
 
 ## 📝 License
 
-本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
+本项目采用 MIT + NO CLAUDE 许可证（MITNC-1.0）- 详见 [LICENSE](LICENSE) 文件
 
 ## 🌟 Star History
 
